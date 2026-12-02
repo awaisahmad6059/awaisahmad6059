@@ -4,7 +4,7 @@
   </a>
 </div>
 
-<h3 align="center">Full-Stack, AI & Mobile Developer — shipping production apps end to end</h3>
+<h3 align="center">Building production apps end to end — mobile, web & AI</h3>
 
 <p align="center">
   <a href="https://github.com/awaisahmad6059">
@@ -13,10 +13,20 @@
 </p>
 
 <p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.aak.remotepresence">
+    <img src="https://img.shields.io/badge/Google_Play-SahulatKaar-0D1117?style=for-the-badge&logo=googleplay&logoColor=3DDC84" alt="SahulatKaar on Google Play" />
+  </a>
+  <a href="https://awais-ahmad-portfolio-black.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Live_Site-3DDC84?style=for-the-badge&logo=googlechrome&logoColor=0D1117" alt="Portfolio website" />
+  </a>
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=awaisahmad6059&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
   <img src="https://img.shields.io/github/followers/awaisahmad6059?label=Followers&style=flat-square&color=3DDC84" alt="Followers" />
   <img src="https://img.shields.io/badge/Location-Pakistan-0D1117?style=flat-square&logo=googlemaps&logoColor=3DDC84" alt="Pakistan" />
   <img src="https://img.shields.io/badge/Open%20to-Full--Stack%2C%20AI%20%26%20Mobile%20Roles-0D1117?style=flat-square&logo=android&logoColor=3DDC84" alt="Open to work" />
+  <img src="https://img.shields.io/badge/BSc%20Computer%20Science-COMSATS%20University%20Islamabad-0D1117?style=flat-square&logo=googlescholar&logoColor=3DDC84" alt="BSc Computer Science — COMSATS University Islamabad" />
 </p>
 
 ---
@@ -174,6 +184,25 @@ object Awais {
 
 ---
 
+## 💬 What Users Say
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p>⭐⭐⭐⭐⭐</p>
+      <p><em>"This is a very helpful app. Excellent work done by the whole team."</em></p>
+      <p><sub><b>Abu Sufyan Tayyab</b> — Google Play review · SahulatKaar</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <p>⭐⭐⭐⭐⭐</p>
+      <p><em>"The app is easy to use and the team is cooperative."</em></p>
+      <p><sub><b>Mohsan Ali</b> — Google Play review · SahulatKaar</sub></p>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -189,9 +218,12 @@ object Awais {
   <img width="100%" src="https://streak-stats.demolab.com?user=awaisahmad6059&theme=dark&hide_border=true&background=0D1117&stroke=3DDC84&ring=3DDC84&fire=3DDC84&currStreakLabel=3DDC84" alt="GitHub streak" />
 </p>
 
+<!-- Contribution snake: enable after first push (Actions → Generate Snake creates the `output` branch) -->
+<!--
 <p align="center">
   <img width="100%" src="https://raw.githubusercontent.com/awaisahmad6059/awaisahmad6059/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
 </p>
+-->
 
 ---
 
