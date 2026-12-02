@@ -218,12 +218,9 @@ object Awais {
   <img width="100%" src="https://streak-stats.demolab.com?user=awaisahmad6059&theme=dark&hide_border=true&background=0D1117&stroke=3DDC84&ring=3DDC84&fire=3DDC84&currStreakLabel=3DDC84" alt="GitHub streak" />
 </p>
 
-<!-- Contribution snake: enable after first push (Actions → Generate Snake creates the `output` branch) -->
-<!--
 <p align="center">
   <img width="100%" src="https://raw.githubusercontent.com/awaisahmad6059/awaisahmad6059/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
 </p>
--->
 
 ---
 
